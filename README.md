@@ -14,7 +14,7 @@ This project was built as part of **Workora's Web Development Internship — Tas
 ![Café Amour Desktop Preview](images/desktop_preview.png)
 
 ### Mobile View
-![Café Amour Mobile Preview](images/phone_preview.png)
+![Café Amour Mobile Preview](images/phone_preview.jpg)
 
 ---
 
