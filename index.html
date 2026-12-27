@@ -1,0 +1,181 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Amour - Bakes and Brews</title>
+  <meta name="description" content="Welcome to Café Amour, your cosy neighbourhood bakery café. Discover freshly baked pastries, delightful sweet treats and handcrafted coffee.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Café Amour, back to the top">
+      <img src="images/logo_1.png" alt="Logo Café Amour" width="45" height="40">
+      <span> Café Amour</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav aria-label="Main">
+      <ul id="site-nav" class="site-nav">
+        <li><a href="#why">Our favourites</a></li>
+        <li><a href="#plans">Cup plans</a></li>
+        <li><a href="#visit">Visit us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="status" id="status" role="status">Checking today's hours</p>
+        <h1>A little sweetness, a little coffee, a lot of love.</h1>
+        <p class="lead">Welcome to Café Amour, a cosy little bakery café where buttery croissants meet freshly brewed coffee. From delightful sweet treats to your favourite cup of coffee, there's always something to fall in love with.</p>
+        <p class="actions">
+          <a class="button" href="#why">Explore our favourites</a>
+          <a class="button ghost" href="#visit">Find us</a>
+        </p>
+      </div>
+      <img class="hero-art" src="images/amour.jpg" alt="Freshly baked pastries and a cup of coffee served at Café Amour" width="560" height="440">
+    </section>
+
+    <section class="why" id="why">
+      <h2>A little taste of Amour</h2>
+      <p class="section-lead">A few favourites, freshly made and served with love.</p>
+      <div class="features">
+        <article class="feature">
+          <img src="images/croissants.jpg" alt="Golden, flaky butter croissant" width="48" height="48">
+          <h3>Butter Croissant</h3>
+          <p>Golden, flaky and buttery. A freshly baked classic that's impossible to resist.</p>
+        </article>
+        <article class="feature">
+          <img src="images/pastrie.jpg" alt="Rich and fudgy chocolate brownie" width="48" height="48">
+          <h3>Chocolate Brownie</h3>
+          <p>Rich, fudgy and filled with chocolate goodness. A little treat for your sweetest cravings.</p>
+        </article>
+        <article class="feature">
+          <img src="images/cappuccino.jpg" alt="Freshly prepared cappuccino with creamy milk foam" width="48" height="48">
+          <h3>Cappuccino</h3>
+          <p>A smooth espresso topped with creamy milk foam, made for your perfect coffee moment.</p>
+        </article>
+        <article class="feature">
+          <img src="images/americano.jpg" alt="Classic cold Americano served with ice" width="48" height="48">
+          <h3>Classic Cold Brew</h3>
+          <p>Slow-steeped coffee, served chilled for a refreshing and smooth coffee experience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="plans-section" id="plans">
+      <h2>Cup plans</h2>
+      <p class="section-lead">Pay once a month, collect your cup any day we are open. Prices include tax.</p>
+      <div class="plans">
+        <article class="plan">
+          <h3>Daily Cutting</h3>
+          <p class="price"><strong>&#8377;499</strong> a month</p>
+          <ul>
+            <li>One cutting chai a day</li>
+            <li>Any day we are open</li>
+            <li>Pause it when you travel</li>
+          </ul>
+          <a class="button" href="#visit">Start at the counter</a>
+        </article>
+        <article class="plan featured">
+          <p class="tag">Most picked</p>
+          <h3>Two a Day</h3>
+          <p class="price"><strong>&#8377;899</strong> a month</p>
+          <ul>
+            <li>Two cups a day: chai or filter coffee</li>
+            <li>One bun maska every Sunday</li>
+            <li>Bring a friend on Fridays</li>
+          </ul>
+          <a class="button" href="#visit">Start at the counter</a>
+        </article>
+        <article class="plan">
+          <h3>Office Kettle</h3>
+          <p class="price"><strong>&#8377;2,499</strong> a month</p>
+          <ul>
+            <li>A kettle of chai for six, delivered at 11</li>
+            <li>Paper cups we take back and recycle</li>
+          </ul>
+          <a class="button" href="#visit">Ask about delivery</a>
+        </article>
+      </div>
+    </section>
+
+<section class="visit" id="visit">
+
+  <div class="visit-grid">
+
+    <div class="visit-card">
+      <div class="visit-image">
+        <img
+          src="images/cozyy.jpg"
+          alt="The cosy interior of Café Amour"
+          width="600"
+          height="100"
+        >
+      </div>
+
+      <div class="visit-content">
+        <p class="eyebrow">YOUR LITTLE CORNER OF COMFORT</p>
+        <h3>Café Amour</h3>
+        <p class="visit-address">
+          14 Banyan Lane, near the old post office
+        </p>
+
+        <div class="visit-contact">
+          <p>
+            <strong>Call us</strong>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </p>
+
+          <p>
+            <strong>Email</strong>
+            <a href="mailto:hello@cafeamour.example">
+              hello@cafeamour.example
+            </a>
+          </p>
+
+          <p>
+            <strong>Follow along</strong>
+            <a href="https://www.instagram.com/cafeamour.bakesandbrews/"
+               target="_blank" rel="noopener noreferrer">
+              @cafeamour.bakesandbrews
+            </a>
+          </p>
+        </div>
+
+        <p class="visit-signoff">We saved you a seat. ♡</p>
+      </div>
+    </div>
+
+    <table class="hours">
+      <caption>Opening hours</caption>
+      <tbody id="hours-rows">
+        <tr data-day="1"><th scope="row">Monday</th><td>7:30 am to 9:00 pm</td></tr>
+        <tr data-day="2"><th scope="row">Tuesday</th><td>Closed</td></tr>
+        <tr data-day="3"><th scope="row">Wednesday</th><td>7:30 am to 9:00 pm</td></tr>
+        <tr data-day="4"><th scope="row">Thursday</th><td>7:30 am to 9:00 pm</td></tr>
+        <tr data-day="5"><th scope="row">Friday</th><td>7:30 am to 11:00 pm</td></tr>
+        <tr data-day="6"><th scope="row">Saturday</th><td>8:00 am to 11:00 pm</td></tr>
+        <tr data-day="0"><th scope="row">Sunday</th><td>8:00 am to 2:00 pm</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Café Amour — Bakes and Brews. Made with love, freshly baked for you.</p>
+    <p><a href="https://www.instagram.com/cafeamour.bakesandbrews/" target="_blank" rel="noopener noreferrer">Follow us on Instagram</a></p>
+    <p>&copy; 2026 Café Amour. All rights reserved.</p>
+  </footer>
+
+  <p id="todo-note" class="todo-note" hidden></p>
+</body>
+</html>

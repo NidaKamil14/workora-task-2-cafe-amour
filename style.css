@@ -1,0 +1,614 @@
+
+/* Café Amour — Bakes and Brews
+   Mobile-first responsive styling.
+   Workora TODOs 1–5 completed. */
+
+:root {
+  --ink: #302017;
+  --muted: #756254;
+  --paper: #f4ebdd;
+  --card: #fffaf2;
+  --line: #e4d4c0;
+  --accent: #9a6844;
+  --accent-dark: #70472f;
+  --leaf: #66704d;
+  --radius: 18px;
+  --space: clamp(1.5rem, 4vw, 3rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 1.2rem + 3.6vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 1.2rem + 1.6vw, 2.5rem);
+  font-weight: 500;
+  margin: 0 0 0.75rem;
+}
+
+h3 {
+  font-weight: 500;
+}
+
+a {
+  color: var(--accent-dark);
+}
+
+main > section {
+  padding: var(--space) 1.25rem;
+  max-width: 76rem;
+  margin-inline: auto;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 20;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  background: var(--accent-dark);
+  color: #fffaf2;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background: var(--ink);
+  transform: translateY(-2px);
+}
+
+.button.ghost {
+  background: transparent;
+  color: var(--accent-dark);
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+.button.ghost:hover {
+  background: #eadbc8;
+}
+
+/* ---------------------------------------- header */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 0.75rem 1.25rem;
+  background: rgb(244 235 221 / 0.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--ink);
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 60px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.menu-button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.site-header nav {
+  flex-basis: 100%;
+}
+
+.site-nav {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-button[aria-expanded="true"] + nav .site-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.5rem 0;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+}
+
+/* ---------------------------------------- hero */
+
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.hero h1 {
+  max-width: 16ch;
+  margin: 1rem 0;
+}
+
+.hero .lead {
+  max-width: 38rem;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: #e9decb;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.status::before {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #b7791f;
+}
+
+.status[data-open="true"]::before {
+  background: var(--leaf);
+}
+
+.lead {
+  font-size: 1.08rem;
+  color: var(--muted);
+  max-width: 38rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.hero-art {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: calc(var(--radius) + 8px);
+  box-shadow: 0 18px 45px -25px rgb(48 32 23 / 0.45);
+}
+
+/* ---------------------------------------- favourites */
+
+#why {
+  padding-top: 3rem;
+}
+
+.section-lead {
+  color: var(--muted);
+  margin-top: 0;
+  max-width: 42rem;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.feature {
+  overflow: hidden;
+  padding: 0 0 1.25rem;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 25px -20px rgb(48 32 23 / 0.5);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px -20px rgb(48 32 23 / 0.45);
+}
+
+.feature img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+
+.feature h3 {
+  margin: 1rem 1.2rem 0.35rem;
+  font-size: 1.3rem;
+}
+
+.feature p {
+  margin: 0 1.2rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ---------------------------------------- cup plans */
+
+#plans {
+  padding-top: 3.5rem;
+}
+
+.plans {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+.plan h3 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+
+.plan ul {
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.plan li {
+  margin-bottom: 0.35rem;
+}
+
+.plan .button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.price strong {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.plan.featured {
+  border: 2px solid var(--accent);
+  box-shadow: 0 18px 40px -24px rgb(112 71 47 / 0.55);
+}
+
+.tag {
+  position: absolute;
+  top: -0.85rem;
+  left: 1.5rem;
+  margin: 0;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  background: var(--accent-dark);
+  color: #fffaf2;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* ---------------------------------------- visit */
+
+/* ---------------------------------------- visit */
+
+#visit {
+  padding-top: 3rem;
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  align-items: start;
+}
+
+/* Contact card */
+.visit-card {
+  overflow: hidden;
+  background: #e9ddca;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 12px 30px -22px rgb(48 32 23 / 0.4);
+}
+
+.visit-image {
+  height: 260px;
+  overflow: hidden;
+}
+
+.visit-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.visit-content {
+  padding: clamp(1.3rem, 3vw, 2rem);
+}
+
+.visit-content .eyebrow {
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.visit-content h3 {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+.visit-address {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.visit-contact {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.visit-contact p {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0;
+}
+
+.visit-contact strong {
+  color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.visit-contact a {
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.visit-contact a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.visit-signoff {
+  margin-top: 1.8rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--accent-dark);
+}
+
+/* Opening hours */
+.hours {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.hours caption {
+  text-align: left;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding-bottom: 0.75rem;
+}
+
+.hours th,
+.hours td {
+  padding: 0.7rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.hours th {
+  font-weight: 600;
+}
+
+.hours tr:last-child td {
+  border-bottom: 0;
+}
+
+.hours tr.today {
+  background: #eadbc8;
+}
+
+.today-tag {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.visit-grid a {
+  text-underline-offset: 4px;
+}
+
+.site-footer {
+  padding: 2.5rem 1.25rem 3rem;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  background: #eee2d1;
+}
+
+.site-footer a {
+  color: var(--accent-dark);
+}
+
+.todo-note {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 30;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: var(--ink);
+  color: #fff;
+}
+
+/* ---------------------------------------- keyboard and motion */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+
+  .button:hover {
+    transform: none;
+  }
+
+  .feature {
+    transition: none;
+  }
+
+  .feature:hover {
+    transform: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------------------------------------- wider screens */
+
+@media (min-width: 48rem) {
+  .menu-button {
+    display: none;
+  }
+
+  .site-header nav {
+    flex-basis: auto;
+  }
+
+  .site-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .plans {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .visit-grid {
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+}
+
+@media (min-width: 56rem) {
+  .hero {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+.brand img {
+  width: 50px;
+  height: 40px;
+  object-fit: contain;
+  transform: scale(1.5);
+}
